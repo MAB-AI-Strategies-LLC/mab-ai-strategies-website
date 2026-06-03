@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import AIChatWidget from "@/components/AIChatWidget";
 import ExitIntentModal from "@/components/ExitIntentModal";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -111,6 +112,7 @@ export default function RootLayout({
         {children}
         <AIChatWidget />
         <ExitIntentModal />
+        <Analytics />
       </body>
     </html>
   );
